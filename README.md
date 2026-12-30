@@ -5,7 +5,9 @@ Webanwendung für SAP QM: die Qualität je Lieferant: Prüflose, Rückweisungen,
 ## Stand
 
 - Weboberfläche und ABAP-Objekte sind fertig und gegen Beispieldaten geprüft (Demo-Server, siehe unten).
-- **In SAP noch nicht installiert und nicht getestet.** Feldnamen und Auswertungen müssen am echten System bestätigt werden.
+- **In SAP installiert** (S/4HANA 2023, Paket `$TMP`, Transaktion `ZQM_LIEF`) und am 30.12.2026 gegen echte Daten geöffnet.
+- Gelaufen: Übersicht, Einzelansicht eines Lieferanten und Qualitätsinfosätze, ohne Fehlermeldung.
+- Noch nicht bestätigt: Rückweisequote und Qualitätskennzahl (im Testsystem lag kein Prüflos mit Verwendungsentscheid im Zeitraum) und offene Reklamationen (es gab keine).
 
 ## Ansichten
 
